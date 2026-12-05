@@ -7,3 +7,24 @@
 @media(max-width:480px){
   .header .brand-mark{width:118px;height:54px}
 }
+
+/* V2.2 — product direction showcase */
+.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 20px}
+.product-art{height:390px}
+.product-art .index{font-weight:700;letter-spacing:.12em}
+.mock-tee{width:190px;height:220px;position:relative;display:flex;align-items:center;justify-content:center;clip-path:polygon(23% 0,39% 8%,61% 8%,77% 0,100% 22%,82% 40%,73% 31%,73% 100%,27% 100%,27% 31%,18% 40%,0 22%);filter:drop-shadow(16px 22px 14px #0005)}
+.mock-black{background:linear-gradient(120deg,#343434,#090909 58%,#242424)}
+.mock-black img{width:100px;height:70px;object-fit:contain}
+.graphic-art{background:#c4c4bb;color:#10100f}
+.mock-cream{background:linear-gradient(120deg,#fffef2,#d7d5c8 65%,#f4f1e6);color:#111}
+.mock-cream strong{font:900 24px/.85 "Barlow Condensed";text-align:center;transform:rotate(-7deg)}
+.mock-jersey{width:190px;height:225px;position:relative;background:repeating-linear-gradient(90deg,#181818 0 25px,#282824 25px 50px);clip-path:polygon(22% 0,39% 8%,61% 8%,78% 0,100% 22%,83% 38%,74% 30%,74% 100%,26% 100%,26% 30%,17% 38%,0 22%);display:flex;align-items:center;justify-content:center;flex-direction:column;box-shadow:12px 18px 20px #0005}
+.mock-jersey span{font:800 18px "Barlow Condensed";color:#eee;letter-spacing:.12em}
+.mock-jersey b{font:900 76px/.9 "Barlow Condensed";color:#eee}
+.mock-charcoal{background:linear-gradient(125deg,#5c5c56,#171715 65%,#33332f);color:#f2f1e9}
+.mock-charcoal span{font:800 18px/.95 "Barlow Condensed";letter-spacing:.08em;text-align:center}
+.mock-charcoal small{font:600 7px "DM Sans";letter-spacing:.14em}
+.product-info{min-height:78px}
+.product-info>span{font-weight:700}
+@media(max-width:800px){.cards{grid-template-columns:1fr 1fr}.product-art{height:330px}}
+@media(max-width:480px){.cards{grid-template-columns:1fr}.product-art{height:340px}.mock-tee,.mock-jersey{transform:scale(.92)}}
