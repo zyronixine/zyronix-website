@@ -137,3 +137,44 @@ img{max-width:100%}
 .product-info{min-height:84px}
 @media(max-width:800px){.product-gallery{height:330px}}
 @media(max-width:520px){.product-gallery{height:360px;gap:5px}.product-shot figcaption{left:7px;bottom:7px;font-size:6px;padding:5px 6px}.product-gallery>.index{top:9px;left:9px;font-size:7px}}
+
+/* ZRX-001 AWAKEN product and enquiry experience */
+.shop{background:var(--paper);color:#111}
+.shop .kicker{color:#696961}
+.awaken-layout{display:grid;grid-template-columns:1.25fr .75fr;gap:5vw;align-items:start}
+.awaken-gallery{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.awaken-image{margin:0;position:relative;background:#e4e1d4;overflow:hidden}
+.awaken-image img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+.awaken-image figcaption{position:absolute;left:12px;bottom:12px;background:#111;color:#f4f1e6;padding:7px 9px;font-size:8px;letter-spacing:.14em}
+.awaken-details{padding:8px 0}
+.product-code{font-size:9px;font-weight:700;letter-spacing:.18em;color:#777;margin:0 0 15px}
+.awaken-details h3{font:900 clamp(38px,5vw,65px)/.9 "Barlow Condensed";margin:0 0 20px;letter-spacing:-.02em}
+.product-description{font-size:12px;line-height:1.8;color:#5d5d57;max-width:440px}
+.price-line{display:flex;align-items:baseline;gap:15px;flex-wrap:wrap;margin:26px 0 20px}
+.price-line strong{font:800 30px "DM Sans"}
+.price-line span{font-size:8px;letter-spacing:.1em;font-weight:700;color:#777}
+.detail-rule{height:1px;background:#c8c8bf}
+.spec-list{margin:10px 0 22px}
+.spec-list div{display:grid;grid-template-columns:105px 1fr;gap:12px;padding:11px 0;border-bottom:1px solid #d7d7cf}
+.spec-list dt{font-size:8px;font-weight:700;letter-spacing:.12em;color:#777}
+.spec-list dd{margin:0;font-size:11px;font-weight:600}
+.production-note{background:#e6e6de;padding:16px;font-size:10px;line-height:1.8;color:#555}
+.production-note b{font-size:8px;letter-spacing:.14em;color:#111}
+.enquire-button{margin-top:12px;background:#111;color:#f4f1e6}
+.enquire-button:hover{background:#333}
+.small-note{font-size:9px;color:#777;line-height:1.6}
+.enquiry{margin-top:90px;padding:55px;background:#171716;color:#f0f0e9;display:grid;grid-template-columns:.7fr 1.3fr;gap:5vw}
+.enquiry-heading h2{font:900 clamp(54px,7vw,90px)/.84 "Barlow Condensed";margin:25px 0}
+.enquiry-heading h2 em{font-style:normal;color:#888}
+.enquiry-heading>p:last-child{font-size:11px;line-height:1.8;color:#aaa;max-width:300px}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+#enquiry-form label{display:flex;flex-direction:column;gap:8px;font-size:8px;font-weight:700;letter-spacing:.12em;color:#b9b9b1}
+#enquiry-form input,#enquiry-form select,#enquiry-form textarea{width:100%;border:1px solid #44443e;background:#22221f;color:#f5f5ef;padding:13px;font:12px "DM Sans";border-radius:0;outline:none}
+#enquiry-form input:focus,#enquiry-form select:focus,#enquiry-form textarea:focus{border-color:#ddd}
+#enquiry-form .full-label{margin-top:16px}
+#enquiry-form .consent{display:flex;flex-direction:row;align-items:center;gap:10px;margin:18px 0;font-size:9px;letter-spacing:0}
+#enquiry-form .consent input{width:16px;height:16px;accent-color:#eee}
+.form-submit{border:0;cursor:pointer}
+.form-status{font-size:9px;color:#aaa;line-height:1.6;margin-top:13px}
+@media(max-width:800px){.awaken-layout{grid-template-columns:1fr}.enquiry{grid-template-columns:1fr;padding:35px;gap:20px}}
+@media(max-width:520px){.awaken-gallery{gap:5px}.enquiry{padding:25px 18px;margin-top:65px}.form-grid{grid-template-columns:1fr}.spec-list div{grid-template-columns:90px 1fr}}
