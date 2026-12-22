@@ -19,3 +19,13 @@ The displayed ₹1,299 regular and ₹1,199 introductory prices are editable pro
 2. Upload/replace `index.html`, `styles.css`, `script.js`, and the complete `assets` folder in the root of your `zyronix-website` GitHub repository.
 3. Commit changes and wait for GitHub Pages to deploy.
 4. Before accepting real enquiries, connect the form to a secure backend and test submission, admin approval, email and WhatsApp notifications.
+
+
+## Important: fixing missing AWAKEN images
+Upload the entire `assets` folder from this ZIP to the root of your GitHub repository.
+It must contain `awaken-front.webp` and `awaken-back.webp` alongside the existing logo and collection images.
+Keep the filenames and lowercase spelling exactly as shown. GitHub Pages is case-sensitive.
+Do not upload only the HTML/CSS/JS files.
+After committing, check these URLs directly:
+- https://zyronixine.github.io/zyronix-website/assets/awaken-front.webp
+- https://zyronixine.github.io/zyronix-website/assets/awaken-back.webp
