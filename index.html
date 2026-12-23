@@ -43,10 +43,12 @@
 <a class="button enquire-button" href="#enquire">ENQUIRE TO ORDER <b>↘</b></a><p class="small-note">Submitting an enquiry does not place an order or require payment.</p>
 </div></div>
 <section class="enquiry" id="enquire"><div class="enquiry-heading"><p class="kicker">[ START YOUR ENQUIRY ]</p><h2>MAKE IT<br><em>YOURS.</em></h2><p>Share your details and preferred size. The ZYRONIX team will review your request and contact you to confirm the next steps.</p></div>
-<form id="enquiry-form">
-<div class="form-grid"><label>YOUR NAME<input name="name" autocomplete="name" required placeholder="Full name"></label><label>EMAIL ADDRESS<input name="email" type="email" autocomplete="email" required placeholder="you@example.com"></label><label>PHONE / WHATSAPP<input name="phone" type="tel" autocomplete="tel" required placeholder="Your contact number"></label><label>SIZE<select name="size" required><option value="">Choose size</option><option>S</option><option>M</option><option>L</option><option>XL</option></select></label><label>QUANTITY<input name="quantity" type="number" min="1" max="5" value="1" required></label><label>DELIVERY PINCODE<input name="pincode" inputmode="numeric" pattern="[0-9]{6}" required placeholder="6-digit pincode"></label></div>
+<form id="enquiry-form" action="https://formspree.io/f/moewplrv" method="POST">
+<input type="hidden" name="_subject" value="New ZYRONIX AWAKEN order enquiry">
+<input type="hidden" name="product" value="ZYRONIX: AWAKEN (ZRX-001)">
+<div class="form-grid"><label>YOUR NAME<input name="name" autocomplete="name" required placeholder="Full name"></label><label>EMAIL ADDRESS<input name="email" type="email" autocomplete="email" required placeholder="you@example.com"></label><label>PHONE NUMBER<input name="phone" type="tel" autocomplete="tel" required placeholder="Your contact number"></label><label>SIZE<select name="size" required><option value="">Choose size</option><option>S</option><option>M</option><option>L</option><option>XL</option></select></label><label>QUANTITY<input name="quantity" type="number" min="1" max="5" value="1" required></label><label>DELIVERY PINCODE<input name="pincode" inputmode="numeric" pattern="[0-9]{6}" required placeholder="6-digit pincode"></label></div>
 <label class="full-label">DELIVERY ADDRESS<textarea name="address" rows="3" required placeholder="House / street, area, city, state"></textarea></label>
-<label class="consent"><input type="checkbox" required><span>I agree to be contacted by ZYRONIX about this enquiry.</span></label>
+<label class="consent"><input type="checkbox" name="contact_consent" value="yes" required><span>I agree to be contacted by ZYRONIX about this enquiry.</span></label>
 <button class="button form-submit" type="submit">PREPARE ENQUIRY <b>↗</b></button><p class="form-status" id="form-status" role="status">Enquiry submission will be enabled once the secure order inbox is connected.</p>
 </form></section>
 </section>
